@@ -1,6 +1,6 @@
 # STROMLAB · Prop Designer
 
-**V0.2 DEV – interaktive Material- und Konstruktionsvorschau · Stromschlag Productions**
+**V0.3 DEV – interaktive Material- und Konstruktionsvorschau · Stromschlag Productions**
 
 Ein eigenständiger Browsereditor für gelaserte, mehrlagige MDF-Requisiten. Der erste Prototyp verwendet native SVG-Geometrie und läuft ohne Server, API oder Build-Schritt. Alle Maße sind Millimeter. `index.html` kann lokal geöffnet werden; für GitHub Pages die Quelle `main` / `/(root)` wählen.
 
@@ -8,7 +8,7 @@ Ein eigenständiger Browsereditor für gelaserte, mehrlagige MDF-Requisiten. Der
 
 - Grundplatte und zusätzliche MDF-Auflagen, Position, Abmessungen, Farbe, Stärke, Eckenradius
 - Elementeditor mit Raster, Ziehen, exakten X/Y-Maßen, Zentrierung, Drittelpositionen, Kopieren, Rückgängig/Wiederholen
-- Lüftungsgenerator mit Live-Schiebereglern für Abmessungen, Anzahl, Steg und Rand, horizontaler oder vertikaler Ausrichtung; präzise Zahlenfelder und berechnete Schlitzmaße
+- Lüftungsgenerator mit Live-Schiebereglern für Abmessungen, Anzahl, Steg und Rand (gekoppelt oder getrennt für links/rechts und oben/unten), horizontaler oder vertikaler Ausrichtung; präzise Zahlenfelder und berechnete Schlitzmaße
 - Rundbohrung, Langloch, Dreifachschlitz, Fenster und Festplattenmotor; Motor-Außendurchmesser und Montagebohrung getrennt, eigene Motorvorlagen speicherbar
 - Konstruktion und Materialdarstellung; visuelle Farbmuster für Plattenfarbe und Hinterlegung, eigene Farbtöne, stufenloses Weathering mit drei Presets
 - Import eigener SVG-Geometrie sowie der STROMLAB-Kandidatenbibliothek (JSON); lokale Speicherung, Projekt-Export/Import
